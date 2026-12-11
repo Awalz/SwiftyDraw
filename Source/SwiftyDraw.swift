@@ -23,7 +23,7 @@ import UIKit
     /**
      SwiftyDrawViewDelegate called when a touch gesture should begin on the SwiftyDrawView using given touch type
      
-     - Parameter view: SwiftyDrawView where touches occured.
+     - Parameter view: SwiftyDrawView where touches occurred.
      - Parameter touchType: Type of touch occuring.
      */
     func swiftyDraw(shouldBeginDrawingIn drawingView: SwiftyDrawView, using touch: UITouch) -> Bool
